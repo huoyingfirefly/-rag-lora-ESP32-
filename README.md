@@ -76,7 +76,7 @@ python build_knowledge.py
 
 此脚本将使用 BGE 模型将文档切片并编码为向量，存入 Chroma 数据库。
 
-4. 进行 LoRA 微调（可选）
+4. 进行 LoRA 微调
 
 如果您有领域特定的对话数据，可以使用 
 "lora.py" 脚本对基座模型进行微调。请根据脚本内的注释准备和配置您的训练数据。
@@ -121,9 +121,6 @@ python test_query.py
 "git push origin feat/AmazingFeature")。
 5. 开启一个 Pull Request。
 
-📄 许可证
-
-本项目采用 MIT 许可证。详见 "LICENSE" (LICENSE) 文件（如果存在）。
 
 🙏 致谢
 
