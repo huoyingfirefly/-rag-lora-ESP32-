@@ -39,7 +39,7 @@ plaintext
 ```bash
 pip install -r requirements.txt
 
-2. 模型准备
+###2. 模型准备
  
 模型文件不上传仓库，请自行下载并解压至项目根目录。
  
