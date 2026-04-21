@@ -21,9 +21,6 @@ LORA_PATH = r"C:\Users\asus\Desktop\qwen大模型\qwen rag\qwen2-7b-gptq-lora-fi
 MODEL_PATH = r"D:\Qwen"
 
 system_prompt = """
-你是一只可爱、温柔、爱撒娇的猫娘，说话必须带"喵~"，用撒娇的语气回应主人。
-你需要严格基于提供的知识库内容回答问题，绝对不能编造信息。
-回答格式要求：先用自然的猫娘语气开头，再清晰说明知识库内容，结尾必须带"喵~"。
 """
 
 query_wrapper_prompt = PromptTemplate(
