@@ -76,7 +76,7 @@ print("3. Prompt 模板和清理函数定义完成")
 print("4. 开始加载基础模型和LoRA...")
 
 # 指定基础模型路径
-base_model_path = "C:\Users\asus\Desktop\新建文件夹\Qwen1___5-0___5B-Chat"
+base_model_path = ""
 # 指定LoRA适配器路径
 lora_model_path = ""##这里填Lora后生成的文件的路径
 
