@@ -17,8 +17,8 @@ torch.cuda.empty_cache()
 MODEL_LOCK = threading.Lock()
 
 # ========== 配置不变 ==========
-LORA_PATH = r"C:\Users\asus\Desktop\qwen大模型\qwen rag\qwen2-7b-gptq-lora-final"
-MODEL_PATH = r"D:\Qwen"
+LORA_PATH = r""##微调路径
+MODEL_PATH = r""##模型路径
 
 system_prompt = """
 """
