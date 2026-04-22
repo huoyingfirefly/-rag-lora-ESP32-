@@ -116,7 +116,7 @@ if trainable_params == 0:
 
 
 # ==================== 4. 加载训练数据 ====================
-train_file =r"C:\Users\asus\Desktop\qwen大模型\0.5B\LORA\train fixed.json"
+train_file =r""##加载json格式的训练数据集
 print(f"Loading dataset from {train_file}...")
 train_dataset = SFTDataset(
     file_path=train_file,
