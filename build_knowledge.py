@@ -27,7 +27,7 @@ from llama_index.vector_stores.chroma import ChromaVectorStore
 import chromadb
 
 # ===== 配置 =====
-embedding_model_path = os.getenv("EMBEDDING_MODEL_PATH", "E:\llm\bge-small-zh-v1.5")
+embedding_model_path = os.getenv("EMBEDDING_MODEL_PATH", "")##这里加载词嵌入模型
 embedding_device = os.getenv("EMBEDDING_DEVICE", "cuda" if torch.cuda.is_available() else "cpu")
 
 persist_dir = "./storage"
@@ -97,4 +97,4 @@ documents = SimpleDirectoryReader(
 ).load_data()
 
 # 👇 就在这里加一行，打印总文档数
-print(f"✅ 成功加载了 {len(documents)} 个文档片段（来自 13 个 .txt 文件）")
+print(f"✅ 成功加载了 {len(documents)} 个文档片段")
