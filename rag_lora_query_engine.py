@@ -71,7 +71,7 @@ def load_model_with_lora_once(llm_model_path, lora_path):
 
     model = AutoModelForCausalLM.from_pretrained(
         llm_model_path,
-        device_map="cuda:0",
+        device_map="cpu",##若用显卡运行请改为cuda
         torch_dtype=torch.float16,
         trust_remote_code=True,
         local_files_only=True,
