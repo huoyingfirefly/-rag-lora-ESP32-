@@ -55,12 +55,6 @@ def clean_response(text, original_prompt=""):
     for token in special_tokens:
         text = text.replace(token, "").strip()
     
-    # 检查是否只有喵~
-    cleaned_text = text.replace("喵", "").replace("~", "").strip()
-    if len(cleaned_text) < 3:  # 如果去掉喵~后基本没内容
-        return "主人想问什么呢？不太明白"
-    
-    # 限制喵~数量
         text = ''.join(result)
     
     # 移除过度重复
