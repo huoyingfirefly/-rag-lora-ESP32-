@@ -55,7 +55,6 @@ def clean_response(text, original_prompt=""):
     for token in special_tokens:
         text = text.replace(token, "").strip()
     
-        text = ''.join(result)
     
     # 移除过度重复
     text = re.sub(r'([!?。，])\1{2,}', r'\1', text)  
