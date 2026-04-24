@@ -96,7 +96,7 @@ try:
         base_model_path,
         trust_remote_code=True,
         torch_dtype=torch.float16,
-        device_map="cuda"
+        device_map="cpu"##若用显卡运行请下载支持库并改为cuda
     )
     
     print("✅ 基础模型加载成功")
