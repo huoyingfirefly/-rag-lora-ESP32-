@@ -67,7 +67,7 @@ def ask_get(query: str = Query(..., description="用户输入的问题")):
             # 🔴 推理前强制清理显存，避免溢出
             torch.cuda.empty_cache()
             
-            # 调用你的生成逻辑
+            # 调用生成逻辑
             answer = generate_answer(query)
             
             # 🔴 推理后再次清理显存，释放资源
@@ -84,7 +84,7 @@ def generate_answer(query: str):
     try:
 
         
-        answer = ask(query)  # 保持你的原有调用
+        answer = ask(query)  # 保持原有调用
         return answer
     except Exception as e:
         print(f"执行ask()函数时失败: {type(e).__name__}: {e}")
