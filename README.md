@@ -51,6 +51,11 @@ source venv/bin/activate  # Linux/Mac
 # 或 venv\Scripts\activate  # Windows
 - 安装依赖:
 pip install -r requirements.txt
+如果下载速度慢可用镜像源
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+若用50系显卡运行程序
+请额外下载pip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu128
+镜像：pip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 -f https://mirrors.aliyun.com/pytorch-wheels/cu128/
 
 2. 模型准备
 
