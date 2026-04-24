@@ -153,7 +153,7 @@ def ask(query: str) -> str:
             engine = get_query_engine()
 
             # ==============================================
-            # 每次都强制重新检索，不使用缓存 → 精度回到原来！
+            # 每次都强制重新检索，不使用缓存 
             # ==============================================
             bundle = QueryBundle(query)
             retrieved_nodes = engine.retriever.retrieve(bundle)
